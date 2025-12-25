@@ -1,0 +1,11 @@
+path: basketball_merged_final
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: player
+  1: referee
+  2: ball
+  3: hoop
